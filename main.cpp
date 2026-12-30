@@ -1,17 +1,28 @@
 // *********************************************************
 // Program: main.cpp
 // Course: CCP6114 Programming Fundamentals
-// Lecture Class:
-// Tutorial Class:
+// Lecture Class: TC1L
+// Tutorial Class: TT3L
 // Trimester: 2630
-// Member_1: ID | NAME | EMAIL | PHONE
-// Member_2: ID | NAME | EMAIL | PHONE
-// Member_3: ID | NAME | EMAIL | PHONE
+// Member_1: 262UC2647L | Vienessh A/L Moorthy | VIENESSH.MOORTHY@student.mmu.edu.my  | 0182561387
+// Member_2: 263UC245H1 | NAHIN BIN MONIR | MONIR.NAHIN1@STUDENT.MMU.EDU.MY | 0182865985
+// Member_3: 253UC256R5 | MUHAMMAD ZHAHIN IELYAS | muhammad.zhahin.ielyas@student.mmu.edu.my | 0177159242
+// Member_4: 262UC251KD | Sasmithamalar A/P Gunalan  | sasmithamalar.gunalan1@student.mmu.edu.my | 01110280907
 // *********************************************************
 // Task Distribution
-// Member_1:
-// Member_2:
-// Member_3:
+// Member_1: Designed the marksheet data structure using structs
+//           and vectors. Implemented CREATE MARKSHEET,
+//           MARKSHEETS and column data type validation.
+//
+// Member_2: Implemented command interpretation, input file
+//           reading, INSERT INTO and student record validation.
+//
+// Member_3: Implemented CREATE FILE, MARKBOOKS, PRINT and
+//           CSV-formatted output for both screen and file.
+//
+// Member_4: Prepared the input file, integrated program files,
+//           tested functionality, verified outputs and
+//           prepared screenshots and documentation.
 // *********************************************************
 
 #include <iostream>
